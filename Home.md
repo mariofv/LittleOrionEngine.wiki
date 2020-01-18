@@ -1,4 +1,4 @@
-![](https://github.com/mariofv/LittleOrionEngine/blob/master/Media/Wiki/wiki-default_scene.png)
+![](https://github.com/mariofv/LittleOrionEngine/blob/master/Media/Wiki/wiki-engine_cover.png)
 
 Welcome to the LittleOrionEngine Wiki!
 
