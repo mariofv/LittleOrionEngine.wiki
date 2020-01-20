@@ -6,7 +6,7 @@
     * [Inspector Window](https://github.com/mariofv/LittleOrionEngine/wiki/Inspector-Window)
     * [Project Window](https://github.com/mariofv/LittleOrionEngine/wiki/Project-Window)
     * [Toolbar](https://github.com/mariofv/LittleOrionEngine/wiki/Toolbar)
-* [Scene Management](https://github.com/mariofv/LittleOrionEngine/wiki/Scenes)  
+* [Scene Management](https://github.com/mariofv/LittleOrionEngine/wiki/Scene-Management)  
 * [GameObjects](https://github.com/mariofv/LittleOrionEngine/wiki/GameObjects)  
 * [Components](https://github.com/mariofv/LittleOrionEngine/wiki/Components)
     * [Transform](https://github.com/mariofv/LittleOrionEngine/wiki/Transform)
