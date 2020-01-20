@@ -6,10 +6,15 @@ The Hierarchy window contains a list of all [GameObjects](https://github.com/mar
 
 ## Creating GameObjects
 The engine has two ways of creating GameObjects.
-- **Directly in the hierarchy:** In order to create a GameObject directly in the hierarchy `RClick` anywhere on it. A menu will show up, and it will give the option to create an empty GameObject or one containing a basic 3D shape (Cube, Sphere, ...). Notice that if you `RClick` on an already created GameObject the new one will be child of it. Otherwise, the new GameObject will be child of root.
+- **Directly in the hierarchy:** In order to create a GameObject directly in the hierarchy `RClick` anywhere on it. A menu will show up, and it will give the option to create an empty GameObject or one containing a basic 3D shape (Cube, Sphere, ...). Notice that if you `RClick` on an already created GameObject the new one will be child of it. Otherwise, the new GameObject will be child of the Scene root.
 
 ![](https://github.com/mariofv/LittleOrionEngine/blob/master/Media/Wiki/wiki-hierarchy_window_create_gameobject.png)
 
-- **Importing a fbx from Assets:** In order to create a GameObject from an imported Asset just drop the desired `.fbx` file from the [Toolbar](https://github.com/mariofv/LittleOrionEngine/wiki/Toolbar). A new GameObject will be created, and it will have one child for each mesh saved in the `.fbx` file.
+- **Importing a fbx from Assets:** In order to create a GameObject from an imported Asset just drop the desired `.fbx` file from the [Toolbar](https://github.com/mariofv/LittleOrionEngine/wiki/Toolbar). A new GameObject will be created as a child of the Scene root, and it will have one child for each mesh saved in the `.fbx` file.
+
+## Deleting GameObjects
+In order to delete a GameObject from the Hierarchy and consequently from the Scene, `RClick` on it and select the option `Delete GameObject`. This will also delete all of its children.
+
+## Parenting
 
 
