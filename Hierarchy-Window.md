@@ -12,7 +12,7 @@ The engine has two ways of creating GameObjects.
 
 *Creating a GameObject from Hierarchy window.*
 
-- **Importing a fbx from Assets:** In order to create a GameObject from an imported Asset just drop the desired `.fbx` file from the [Toolbar](https://github.com/mariofv/LittleOrionEngine/wiki/Toolbar). A new GameObject will be created as a child of the Scene root, and it will have one child for each mesh saved in the `.fbx` file.
+- **Importing a fbx from Assets:** In order to create a GameObject from an imported Asset just drop the desired `.fbx` file from the [Project Window](https://github.com/mariofv/LittleOrionEngine/wiki/Project-Window). A new GameObject will be created as a child of the Scene root, and it will have one child for each mesh saved in the `.fbx` file.
 
 ## Deleting GameObjects
 In order to delete a GameObject from the Hierarchy and consequently from the Scene, `RClick` on it and select the option `Delete GameObject`. This will also delete all of its children.
