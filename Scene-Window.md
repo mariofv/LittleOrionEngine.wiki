@@ -30,3 +30,6 @@ The engine offers the possibility to edit GameObjects [geometric transformations
 ![](https://github.com/mariofv/LittleOrionEngine/blob/master/Media/Wiki/wiki-scene_gizmo_controls.png)
 
 *Translation Gizmo* 
+
+## Creating GameObjects
+Is possible to create a GameObject from an imported Asset just dropping the desired `.fbx` file from the [Project Window](https://github.com/mariofv/LittleOrionEngine/wiki/Project-Window). A new GameObject will be created as a child of the Scene root, and it will have one child for each mesh saved in the `.fbx` file.
