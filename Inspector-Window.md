@@ -15,7 +15,7 @@ In order to add a new Component to the selected GameObject `LClick` on the butto
 In order to delete a Component of the selected GameObject `LClick` on the button `Delete` inside the desired Component. After that it will be removed from the selected GameObject. Be careful, at the moment this process is irreversible!
 
 ## Enabling/Disabling Components
-In order to change the Active status of a Component of the selected GameObject `LClick` on the checkbox `Active` inside the desired Component. This will have different effects depending on the type of the Component. For instance, a disabled[Mesh Component](https://github.com/mariofv/LittleOrionEngine/wiki/Mesh) will be not drawn in the [Scene](https://github.com/mariofv/LittleOrionEngine/wiki/Scene-Management).
+In order to change the Active status of a Component of the selected GameObject `LClick` on the checkbox `Active` inside the desired Component. This will have different effects depending on the type of the Component. For instance, a disabled [Mesh](https://github.com/mariofv/LittleOrionEngine/wiki/Mesh) Component will be not drawn in the [Scene](https://github.com/mariofv/LittleOrionEngine/wiki/Scene-Management).
 
 ## Editing Components
 You can edit the properties of a Component that is attached to the selected GameObject by modifying the different values shown in the Inspector Window.
