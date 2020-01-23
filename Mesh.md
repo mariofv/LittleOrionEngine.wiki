@@ -1,1 +1,1 @@
-Component Mesh is used to represent a [GameObject](https://github.com/mariofv/LittleOrionEngine/wiki/GameObject) volumetric representation. 
+Component Mesh is used to represent a [GameObject](https://github.com/mariofv/LittleOrionEngine/wiki/GameObject) volumetric representation. The [Inspector Window](https://github.com/mariofv/LittleOrionEngine/wiki/Inspector-Window) gives the option to change the shading model of the mesh, using the dropdown menu inside the Mesh Component.
