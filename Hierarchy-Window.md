@@ -1,6 +1,6 @@
 ![](https://github.com/mariofv/LittleOrionEngine/blob/master/Media/Wiki/wiki-hierarchy_window.png)
 
-*The default Hierarchy window.*
+*The default Hierarchy Window.*
 
 The Hierarchy window contains a list of all [GameObjects](https://github.com/mariofv/LittleOrionEngine/wiki/GameObjects) in the current [Scene](https://github.com/mariofv/LittleOrionEngine/wiki/Scene-Management). Here you can create new GameObjects or delete them. Also, you can re-order the hierarchy and make GameObjects children or parent of each other.
 
