@@ -10,7 +10,7 @@ The engine has two ways of creating GameObjects.
 
 ![](https://github.com/mariofv/LittleOrionEngine/blob/master/Media/Wiki/wiki-hierarchy_window_create_gameobject.png)
 
-*Creating a GameObject from Hierarchy window.*
+*Creating a GameObject from Hierarchy Window.*
 
 - **Importing a fbx from Assets:** In order to create a GameObject from an imported Asset just drop the desired `.fbx` file from the [Project Window](https://github.com/mariofv/LittleOrionEngine/wiki/Project-Window). A new GameObject will be created as a child of the Scene root, and it will have one child for each mesh saved in the `.fbx` file.
 
