@@ -14,3 +14,8 @@
     * [Material](https://github.com/mariofv/LittleOrionEngine/wiki/Material)
     * [Camera](https://github.com/mariofv/LittleOrionEngine/wiki/Camera)
     * [Light](https://github.com/mariofv/LittleOrionEngine/wiki/Light)
+
+
+***
+
+[C++ Coding Style Guidelines](https://github.com/mariofv/LittleOrionEngine/wiki/Cpp-Coding-Style-Guidelines)
